@@ -1,0 +1,12 @@
+node_modules/
+.env
+tokens.db.json
+users.db.json
+questions.db.json.bak
+data/discussions.json
+public/images/*
+!public/images/.gitkeep
+chi_sim.traineddata
+eng.traineddata
+questions.db.json
+wechat-mini/
